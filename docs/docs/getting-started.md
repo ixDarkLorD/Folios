@@ -8,7 +8,8 @@ The quickest start is the template resource pack, `folios-book-template`, which 
 [Downloads](../downloads.md) section. It holds one complete example book with every kind of page, and a README of the
 keys.
 
-1. Copy the template folder into `.minecraft/resourcepacks/` and turn it on in **Options → Resource Packs**.
+1. Put the zip into `.minecraft/resourcepacks/` (unzip it there instead to edit it) and turn it on in
+   **Options → Resource Packs**.
 2. Rename `assets/mymod` to your namespace and `folios/my_guide` to your book's id, and the keys in
    `lang/en_us.json` to match.
 
