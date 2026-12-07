@@ -1,7 +1,9 @@
 {
   "pack": {
     "description": "My Folios guide book",
-    "min_format": 84,
-    "max_format": 84
+    "pack_format": 15,
+    "supported_formats": [15, 97],
+    "min_format": 15,
+    "max_format": 97
   }
 }
