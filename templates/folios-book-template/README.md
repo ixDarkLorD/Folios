@@ -5,10 +5,11 @@ mod's own `assets`), not a data pack.
 
 ## Use it
 
-1. Copy this folder into `.minecraft/resourcepacks/` and turn it on in Options → Resource Packs.
+1. Put the zip, or this folder unzipped, into `.minecraft/resourcepacks/` and turn it on in Options → Resource Packs.
 2. Rename `assets/mymod` to your namespace and `folios/my_guide` to your book's id. The book is then `<namespace>:<id>`.
    Rename the keys in `lang/en_us.json` (and where the book's files use them) to match.
-3. Get it in game: `/give @s folios:guide_book[folios:guide_book="mymod:my_guide"]`
+3. Get it in game: `/give @s folios:guide_book[folios:guide_book="mymod:my_guide"]`, or on 1.20.1
+   `/give @s folios:guide_book{folios_book:"mymod:my_guide"}`
 4. Edit the JSON and press **F3 + T** to reload while the game runs.
 
 ## Layout
